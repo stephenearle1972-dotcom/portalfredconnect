@@ -1,0 +1,18 @@
+{
+  "site": {
+    "name": "Port Alfred Connect",
+    "townName": "Port Alfred",
+    "region": "Eastern Cape Coast"
+  },
+  "contact": {
+    "whatsapp": "+27460000000",
+    "email": "hello@portalfredconnect.co.za"
+  },
+  "theme": {
+    "colors": {
+      "primary": "#0077be",
+      "secondary": "#f4a460",
+      "accent": "#e8f4f8"
+    }
+  }
+}
